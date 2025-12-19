@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001367036952",
+    "project_id": "fajrul-eb9ac",
+    "storage_bucket": "fajrul-eb9ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001367036952:android:47226a22de75416af98f6d",
+        "android_client_info": {
+          "package_name": "id.ac.unp.ft.informatika.psb.uasfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGT39bLRfUO2PK0G6O3uAtA95B_85NnaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
